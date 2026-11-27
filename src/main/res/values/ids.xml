@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="rbVetorial" type="id">Vet Map</item>
+    <item name="rbSatelite" type="id">Satellite</item>
+    <item name="rbNorthUp" type="id">North up</item>
+    <item name="btnSalvarConfig" type="id">Save</item>
+    <item name="rbCourseUp" type="id">Course up</item>
+</resources>
